@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<title>Contact and Preorders | North Star Bakery</title>
+<link href="styles.css" rel="stylesheet"/></head>
+<body class="contact">
+<header>
+<img alt="North Star Bakery logo" src="media/bakery-logo_c.png" width="180"/>
+<nav aria-label="Main navigation">
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="products.html">Products</a></li>
+<li><a href="about.html">About</a></li>
+<li><a aria-current="page" href="contact.html">Contact</a></li>
+</ul>
+</nav>
+</header>
+<main>
+<h1>Contact and Preorders</h1>
+<div class="cards"><section>
+<h2>Request a preorder or ask a question</h2>
+<p>This sample form demonstrates validation only; it does not send orders.</p>
+<form action="contact.html" method="get">
+<fieldset>
+<legend>Contact information</legend>
+<p><label for="name">Full name (required)</label><br/>
+<input id="name" required="" type="text"/></p>
+<p><label for="email">Email (required)</label><br/>
+<input id="email" required="" type="email"/></p>
+</fieldset>
+<fieldset>
+<legend>Request details</legend>
+<p><label for="pickup">Pickup date (for preorders)</label><br/>
+<input id="pickup" type="date"/></p>
+<p><label for="request">Request type (required)</label><br/>
+<select id="request" required="">
+<option value="">Choose a request type</option>
+<option value="preorder">Preorder</option>
+<option value="question">General question</option>
+</select></p>
+<p><label for="details">Item details (required)</label><br/>
+<textarea id="details" required="" rows="4"></textarea></p>
+<p><label for="allergies">Allergy notes (optional)</label><br/>
+<textarea id="allergies" rows="3"></textarea></p>
+</fieldset>
+<button type="submit">Submit sample request</button>
+</form>
+</section><section>
+<h2>Location and hours</h2>
+<p>123 Main Street, Sampletown (example address)</p>
+<p>Tuesday–Sunday: 7 a.m.–3 p.m. Monday: Closed.</p>
+</section></div>
+
+</main>
+<footer>
+<p>North Star Bakery | Neighborhood baking</p>
+<p>Sample business information for a class project.</p>
+</footer>
+</body>
+</html>
