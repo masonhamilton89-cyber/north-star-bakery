@@ -29,3 +29,9 @@ footer { background: var(--brown); color: var(--white); text-align: center; padd
  .cards { flex-direction: row; flex-wrap: wrap; gap: 1.5rem; } .cards section { flex: 1 1 28%; }
  .contact .cards section:first-child { flex: 2 1 55%; }
 }
+
+/* Touchstone 4: interactive controls and validation */
+[data-favorite][aria-pressed="true"] { background: var(--cream); color: var(--brown); box-shadow: inset 0 0 0 2px var(--brown); }
+.field-error { display: block; color: #a02020; font-size: .9rem; font-weight: bold; }
+[aria-invalid="true"] { border: 2px solid #a02020; }
+#form-status { font-weight: bold; }

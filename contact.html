@@ -23,41 +23,41 @@
 <div class="cards"><section>
 <h2>Request a preorder or ask a question</h2>
 <p>This sample form demonstrates validation only; it does not send orders.</p>
-<form action="contact.html" method="get">
+<form action="contact.html" id="request-form" method="get" novalidate="">
 <fieldset>
 <legend>Contact information</legend>
 <p><label for="name">Full name (required)</label><br/>
-<input id="name" required="" type="text"/></p>
+<input aria-describedby="name-error" id="name" required="" type="text"/><span aria-live="polite" class="field-error" id="name-error"></span></p>
 <p><label for="email">Email (required)</label><br/>
-<input id="email" required="" type="email"/></p>
+<input aria-describedby="email-error" id="email" required="" type="email"/><span aria-live="polite" class="field-error" id="email-error"></span></p>
 </fieldset>
 <fieldset>
 <legend>Request details</legend>
 <p><label for="pickup">Pickup date (for preorders)</label><br/>
 <input id="pickup" type="date"/></p>
 <p><label for="request">Request type (required)</label><br/>
-<select id="request" required="">
+<select aria-describedby="request-error" id="request" required="">
 <option value="">Choose a request type</option>
 <option value="preorder">Preorder</option>
 <option value="question">General question</option>
-</select></p>
+</select><span aria-live="polite" class="field-error" id="request-error"></span></p>
 <p><label for="details">Item details (required)</label><br/>
-<textarea id="details" required="" rows="4"></textarea></p>
+<textarea aria-describedby="details-error" id="details" required="" rows="4"></textarea><span aria-live="polite" class="field-error" id="details-error"></span></p>
 <p><label for="allergies">Allergy notes (optional)</label><br/>
 <textarea id="allergies" rows="3"></textarea></p>
 </fieldset>
 <button type="submit">Submit sample request</button>
-</form>
+<p id="form-status" role="status"></p></form>
 </section><section>
 <h2>Location and hours</h2>
 <p>123 Main Street, Sampletown (example address)</p>
 <p>Tuesday–Sunday: 7 a.m.–3 p.m. Monday: Closed.</p>
 </section></div>
-
 </main>
 <footer>
 <p>North Star Bakery | Neighborhood baking</p>
 <p>Sample business information for a class project.</p>
 </footer>
+<script src="script.js" defer></script>
 </body>
 </html>
